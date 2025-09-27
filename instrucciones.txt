@@ -1,0 +1,25 @@
+
+######### para correr el front #######
+si da error hay que poner el comando de nuevo . se puede tomar hasta 3 intentos
+
+
+npx expo start --tunnel
+
+
+#### para correr el backend #####
+
+ cd .\backend\ 
+node server.js
+
+
+
+######## para correr el script de crear usuario de admin y empleado ##########
+cd .\backend\ 
+node scripts/createUsers.js
+
+
+
+importante: 
+en la carpeta config el archivo llamado api.ts /// cambiar la IP
+
+nombre de la base de datos : protectores
