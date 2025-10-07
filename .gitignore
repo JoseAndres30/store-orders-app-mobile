@@ -22,13 +22,28 @@ expo-env.d.ts
 npm-debug.*
 yarn-debug.*
 yarn-error.*
+*.log
 
 # macos
 .DS_Store
 *.pem
 
 # local env files
+.env
 .env*.local
 
 # typescript
 *.tsbuildinfo
+build/
+out/
+
+# editor config
+.vscode/
+
+# supabase
+.supabase/
+
+# test coverage
+coverage/
+
+.bolt/
